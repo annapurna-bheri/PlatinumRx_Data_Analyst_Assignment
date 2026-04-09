@@ -77,9 +77,9 @@ Removes duplicate characters while preserving order.
 ---
  🔗 Submission Links
 
-- GitHub Repository: <ADD YOUR LINK>
-- Spreadsheet Link: <ADD GOOGLE SHEET LINK>
-- Screen Recording: <ADD DRIVE LINK>
+- GitHub Repository:https://github.com/annapurna-bheri/PlatinumRx_Data_Analyst_Assignment/tree/main
+- Spreadsheet Link:https://drive.google.com/file/d/14vIa8G7oElwh8cIo-eZeUG0LoWEOeMKQ/view?usp=sharing
+- Screen Recording:https://docs.google.com/spreadsheets/d/1Rgikw02ea3GNTkB-L7XAGnzUCpKZYqSM/edit?usp=sharing&ouid=113738517205720210486&rtpof=true&sd=true
   
 Author
 Annapurna Bheri
